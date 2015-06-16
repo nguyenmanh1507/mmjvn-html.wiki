@@ -1,6 +1,6 @@
 # MMJ.VN static version
 ## Tool use
-* Yoeman for scaffolding project
+* Yeoman for scaffolding project
 * Bower for manage dependencies
 * Gruntjs for automatic tasks
 ## Dependencies
